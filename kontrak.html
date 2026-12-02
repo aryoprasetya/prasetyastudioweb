@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3B83F6">
+<title>Kontrak Project Digital | Prasetya Studio</title>
+<link rel="icon" href="images/logo duwa.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<style>
+:root{--primary:#3B83F6;--primary-dark:#1E3A8A;--bg:#F6F8FB;--white:#fff;--text:#1F2937;--muted:#6B7280;--border:#E5E7EB;--success:#16a34a;--danger:#dc2626}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{text-decoration:none;color:inherit}.container{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--border)}.header-inner{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo img{height:39px;max-width:220px;object-fit:contain}nav{display:flex;gap:26px}nav a{font-size:13px;color:var(--muted);font-weight:700}.menu-toggle{display:none;border:0;background:none;font-size:27px;color:var(--text)}
+.hero{background:linear-gradient(135deg,#1E3A8A,#3B83F6);color:#fff;text-align:center;padding:43px 0 48px}.hero h1{font-size:clamp(27px,4vw,39px);line-height:1.2;margin:0 0 9px}.hero p{margin:0;color:#eaf2ff;font-size:14px}
+main{padding:28px 0 64px}.intro{max-width:850px;margin:0 auto 22px;text-align:center;color:var(--muted);font-size:13px}
+.progress{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 22px}.progress span{font-size:11px;font-weight:800;color:#64748b;background:#e9eef6;border-radius:99px;padding:7px 12px}.progress span.active{background:#dbeafe;color:#1d4ed8}
+.form-shell{max-width:950px;margin:auto;background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:0 14px 40px rgba(15,23,42,.06);overflow:hidden}.form-top{padding:22px 26px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:12px}.form-top h2{font-size:17px;margin:0}.form-top p{font-size:12px;color:var(--muted);margin:3px 0 0}.form-content{padding:25px 26px}.section{margin-bottom:28px}.section:last-child{margin-bottom:0}.section-title{display:flex;align-items:center;gap:10px;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid #edf0f5;font-size:15px}.section-title i{font-size:20px;color:var(--primary)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px}.field{min-width:0}.field.full{grid-column:1/-1}label{display:block;font-size:12px;font-weight:800;margin:0 0 6px;color:#374151}label em{color:var(--danger);font-style:normal}input,select,textarea{width:100%;border:1px solid #dce2ea;border-radius:10px;padding:11px 12px;font:500 13px Manrope,sans-serif;color:var(--text);background:#fff;outline:none;transition:border .15s,box-shadow .15s}input:focus,select:focus,textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px #3b83f61c}textarea{min-height:88px;resize:vertical}input[type=color]{height:43px;padding:4px;cursor:pointer}.hint{font-size:10px;color:var(--muted);margin-top:4px}.color-row{display:flex;align-items:center;gap:9px}.color-row input[type=color]{width:50px;flex:none}.color-row input[type=text]{flex:1}.checkline{display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid var(--border);border-radius:10px;font-size:12px;color:#4b5563}.checkline input{width:16px;height:16px;margin-top:3px;flex:none}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:10px;padding:12px 17px;font:800 13px Manrope,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn-primary{background:var(--primary);color:#fff}.btn-primary:hover{background:#2563eb}.btn-light{background:#eef2f7;color:#334155}.btn:disabled{opacity:.55;cursor:not-allowed}.message{display:none;margin-top:15px;padding:12px 14px;border-radius:10px;font-size:12px;font-weight:700}.message.error{display:block;background:#fee2e2;color:#991b1b}.message.success{display:block;background:#dcfce7;color:#166534}
+.result{display:none;max-width:950px;margin:22px auto 0;background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px}.result h2{margin:0 0 5px;font-size:20px}.result p{color:var(--muted);font-size:13px}.result-code{font-size:18px;font-weight:800;color:var(--primary);overflow-wrap:anywhere}.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}.verify-card{display:none;max-width:850px;margin:25px auto;background:#fff;border:1px solid var(--border);border-radius:18px;padding:26px;box-shadow:0 14px 40px rgba(15,23,42,.06)}.verify-head{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid var(--border);padding-bottom:15px}.status{display:inline-block;padding:6px 11px;border-radius:99px;background:#dbeafe;color:#1d4ed8;font-size:11px;font-weight:800}.verify-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.verify-item{padding:11px 0;border-bottom:1px solid #edf0f5;font-size:12px}.verify-item span{display:block;color:var(--muted);font-size:10px}.verify-item strong{overflow-wrap:anywhere}.verify-error{text-align:center;padding:40px 15px;color:var(--danger)}
+footer{background:#fff;border-top:1px solid var(--border)}.footer-top{padding:38px 0}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}.footer-grid h4{font-size:13px;margin:0 0 10px}.footer-grid p,.footer-grid a{font-size:12px;color:var(--muted);display:block;margin:5px 0}.footer-logo img{height:35px;max-width:220px;object-fit:contain}.footer-bottom{text-align:center;border-top:1px solid var(--border);padding:14px;font-size:11px;color:var(--muted)}
+@media(max-width:760px){nav{display:none}.menu-toggle{display:block}.header-inner{height:62px}.logo img{height:32px;max-width:190px}.mobile-nav{display:none;padding:8px 18px 14px;border-top:1px solid var(--border)}.mobile-nav a{display:block;padding:9px 0;font-size:13px;color:var(--muted)}.grid,.verify-grid{grid-template-columns:1fr}.form-content{padding:20px 17px}.form-top{padding:18px}.footer-grid{grid-template-columns:1fr}.verify-head{display:block}.actions .btn{width:100%}.container{width:min(100% - 28px,1120px)}}
+@media print{header,footer,.hero,.intro,.progress,.form-shell,.result-actions{display:none!important}body{background:#fff}.verify-card{display:block!important;box-shadow:none;border:0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container header-inner">
+  <a class="logo" href="index.html"><img src="images/logo ps.png" alt="Prasetya Studio"></a>
+  <nav><a href="index.html#beranda">Beranda</a><a href="index.html#tentang">Tentang</a><a href="index.html#layanan">Layanan</a><a href="index.html#portofolio">Portofolio</a><a href="index.html#harga">Pricelist</a></nav>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Buka menu"><i class='bx bx-menu'></i></button>
+ </div>
+ <div class="mobile-nav" id="mobileNav"><a href="index.html#beranda">Beranda</a><a href="index.html#tentang">Tentang</a><a href="index.html#layanan">Layanan</a><a href="index.html#portofolio">Portofolio</a><a href="index.html#harga">Pricelist</a></div>
+</header>
+<section class="hero"><div class="container"><h1>Formulir Kontrak Project</h1><p>Dokumentasi brief, ruang lingkup, dan kesepakatan project Prasetya Studio.</p></div></section>
+<main class="container">
+ <p class="intro" id="introText">Isi formulir berikut bersama klien sebelum project dimulai. Data akan tersimpan di database spreadsheet dan dokumen kontrak dapat diunduh dalam format PDF dengan QR code untuk verifikasi.</p>
+ <div class="progress" id="progress"><span class="active">01 Identitas</span><span>02 Brief Project</span><span>03 Kesepakatan</span></div>
+ <section class="form-shell" id="formShell">
+  <div class="form-top"><div><h2>Data Kontrak Digital</h2><p>Kolom bertanda <b>*</b> wajib diisi.</p></div><i class='bx bx-file-blank' style="font-size:30px;color:#3B83F6"></i></div>
+  <form id="contractForm" class="form-content">
+   <div class="section">
+    <h3 class="section-title"><i class='bx bx-user'></i> 01. Identitas Klien</h3>
+    <div class="grid">
+     <div class="field"><label>Nama lengkap klien <em>*</em></label><input name="client_name" required maxlength="120" placeholder="Nama sesuai identitas"></div>
+     <div class="field"><label>Perusahaan / instansi</label><input name="client_company" maxlength="150" placeholder="Opsional"></div>
+     <div class="field"><label>Nomor WhatsApp / kontak <em>*</em></label><input name="client_phone" required maxlength="40" placeholder="08xxxxxxxxxx"></div>
+     <div class="field"><label>Email</label><input name="client_email" type="email" maxlength="150" placeholder="nama@email.com"></div>
+     <div class="field full"><label>Alamat klien</label><textarea name="client_address" placeholder="Alamat domisili atau alamat instansi"></textarea></div>
+    </div>
+   </div>
+   <div class="section">
+    <h3 class="section-title"><i class='bx bx-layer'></i> 02. Informasi Project</h3>
+    <div class="grid">
+     <div class="field"><label>Jenis project <em>*</em></label><select name="project_type" required><option value="">Pilih jenis project</option><option>Desain Grafis</option><option>Desain Identitas Visual / Branding</option><option>Desain Media Sosial</option><option>Desain Cetak</option><option>UI/UX Design</option><option>Website Development</option><option>Website Design & Development</option><option>Lainnya</option></select></div>
+     <div class="field"><label>Nama project <em>*</em></label><input name="project_name" required placeholder="Contoh: Website Company Profile"></div>
+     <div class="field full"><label>Deskripsi singkat project</label><textarea name="project_description" placeholder="Jelaskan kebutuhan dan tujuan project"></textarea></div>
+     <div class="field full"><label>Output / deliverables</label><textarea name="deliverables" placeholder="Contoh: 1 logo utama, 3 variasi, file AI, PNG, PDF; atau website 5 halaman"></textarea></div>
+     <div class="field"><label>Link referensi / inspirasi</label><textarea name="reference_links" placeholder="Masukkan tautan referensi (jika ada)"></textarea></div>
+     <div class="field"><label>Target audiens</label><textarea name="target_audience" placeholder="Siapa target pengguna/audiensnya?"></textarea></div>
+    </div>
+   </div>
+   <div class="section">
+    <h3 class="section-title"><i class='bx bx-palette'></i> 03. Konsep Kreatif & Detail Teknis</h3>
+    <div class="grid">
+     <div class="field full"><label>Konsep utama / pesan yang ingin disampaikan <em>*</em></label><textarea name="concept" required placeholder="Ceritakan ide utama, karakter, pesan, dan kesan yang ingin dibangun"></textarea></div>
+     <div class="field"><label>Gaya desain / visual</label><select name="style_direction"><option value="">Pilih atau jelaskan di catatan</option><option>Minimalis & modern</option><option>Profesional & korporat</option><option>Elegan & premium</option><option playful & colorful</option><option>Futuristik</option><option>Editorial</option><option>Custom sesuai brief</option></select></div>
+     <div class="field"><label>Preferensi font / tipografi</label><input name="font_preferences" placeholder="Contoh: Manrope, Poppins, bebas"></div>
+     <div class="field"><label>Warna utama</label><div class="color-row"><input type="color" value="#3B83F6" data-color="color_primary"><input type="text" name="color_primary" value="#3B83F6" maxlength="80"></div></div>
+     <div class="field"><label>Warna sekunder</label><div class="color-row"><input type="color" value="#1E3A8A" data-color="color_secondary"><input type="text" name="color_secondary" value="#1E3A8A" maxlength="80"></div></div>
+     <div class="field"><label>Warna aksen</label><div class="color-row"><input type="color" value="#F6F8FB" data-color="color_accent"><input type="text" name="color_accent" value="#F6F8FB" maxlength="80"></div></div>
+     <div class="field"><label>Catatan warna / warna yang dihindari</label><input name="color_notes" placeholder="Contoh: hindari warna neon"></div>
+     <div class="field"><label>Ukuran / dimensi desain</label><input name="dimensions" placeholder="Contoh: 1080×1080 px, A4, banner 3×1 m"></div>
+     <div class="field"><label>Platform website (jika ada)</label><input name="platform" placeholder="Contoh: website responsif, WordPress, HTML statis"></div>
+     <div class="field"><label>Fitur / halaman website</label><textarea name="features" placeholder="Contoh: Beranda, Tentang, Layanan, Kontak, formulir, dashboard"></textarea></div>
+     <div class="field"><label>Jumlah halaman / variasi desain</label><input name="pages_count" placeholder="Contoh: 5 halaman / 8 desain"></div>
+     <div class="field"><label>Domain & hosting</label><input name="domain_hosting" placeholder="Siapa yang menyediakan? Sudah tersedia atau belum?"></div>
+     <div class="field full"><label>Materi yang disediakan klien</label><textarea name="content_materials" placeholder="Logo, foto, teks, copywriting, akses domain/hosting, aset, dan lainnya"></textarea></div>
+    </div>
+   </div>
+   <div class="section">
+    <h3 class="section-title"><i class='bx bx-calendar-check'></i> 04. Waktu, Biaya & Revisi</h3>
+    <div class="grid">
+     <div class="field"><label>Target penyelesaian <em>*</em></label><input name="deadline" required type="date"></div>
+     <div class="field"><label>Jumlah revisi yang termasuk</label><input name="revision_count" placeholder="Contoh: 2 kali revisi minor"></div>
+     <div class="field full"><label>Tahapan pengerjaan</label><textarea name="milestones" placeholder="Contoh: brief → konsep → preview → revisi → final"></textarea></div>
+     <div class="field"><label>Biaya project (Rp) <em>*</em></label><input name="project_price" required placeholder="Contoh: 750000" inputmode="numeric"></div>
+     <div class="field"><label>Ketentuan pembayaran</label><select name="payment_terms"><option value="">Pilih ketentuan</option><option>DP 50%, pelunasan sebelum file final diserahkan</option><option>DP 30%, 40% saat preview, 30% sebelum final</option><option>Pelunasan di awal</option><option>Sesuai kesepakatan tertulis</option></select></div>
+     <div class="field full"><label>Biaya tambahan / pihak ketiga</label><textarea name="additional_costs" placeholder="Contoh: domain, hosting, font premium, stok foto, plugin, cetak, atau tulis 'Tidak ada'"></textarea></div>
+    </div>
+   </div>
+   <div class="section">
+    <h3 class="section-title"><i class='bx bx-shield-quarter'></i> 05. Hak Penggunaan & Persetujuan</h3>
+    <div class="grid">
+     <div class="field"><label>Hak penggunaan hasil project</label><select name="usage_rights"><option>Hak penggunaan diberikan setelah pelunasan</option><option>Lisensi penggunaan sesuai kesepakatan</option><option>File sumber/editable termasuk dalam deliverables</option><option>Sesuai kesepakatan tertulis</option></select></div>
+     <div class="field"><label>Kerahasiaan project</label><select name="confidentiality"><option>Project boleh ditampilkan sebagai portofolio setelah dipublikasikan</option><option>Project bersifat rahasia dan tidak untuk portofolio</option><option>Perlu persetujuan klien sebelum dipublikasikan</option></select></div>
+     <div class="field full"><label>Ketentuan khusus / catatan tambahan</label><textarea name="special_terms" placeholder="Tuliskan kesepakatan khusus lainnya"></textarea></div>
+     <div class="field"><label>Nama klien sebagai tanda persetujuan <em>*</em></label><input name="client_signature" required placeholder="Ketik nama lengkap klien"></div>
+     <div class="field"><label>Nama perwakilan Prasetya Studio</label><input name="studio_signature" value="Aryo Yulio Prasetya" placeholder="Nama penanggung jawab"></div>
+     <div class="field full"><label class="checkline"><input type="checkbox" name="agreement" value="yes" required><span>Saya menyatakan bahwa data dan brief yang diisi sudah benar, telah membaca ketentuan umum kontrak, serta menyetujui ruang lingkup, biaya, waktu, revisi, dan ketentuan project yang tercantum. Persetujuan ini dicatat secara digital.</span></label></div>
+    </div>
+   </div>
+   <div class="actions"><button class="btn btn-primary" id="submitBtn" type="submit"><i class='bx bx-save'></i> Simpan & Buat Kontrak PDF</button><button class="btn btn-light" type="reset"><i class='bx bx-reset'></i> Reset Form</button></div>
+   <div id="formMessage" class="message"></div>
+  </form>
+ </section>
+ <section class="result" id="result">
+  <h2><i class='bx bx-check-circle' style="color:#16a34a"></i> Kontrak berhasil dibuat</h2>
+  <p>Data telah dikirim ke spreadsheet. Unduh PDF dan simpan nomor kontrak berikut untuk pengecekan kembali.</p>
+  <div class="result-code" id="resultCode"></div>
+  <div class="result-actions"><a class="btn btn-primary" id="pdfLink" target="_blank" rel="noopener"><i class='bx bx-download'></i> Download Kontrak PDF</a><a class="btn btn-light" id="verifyLink" target="_blank" rel="noopener"><i class='bx bx-qr-scan'></i> Buka Halaman Verifikasi</a></div>
+ </section>
+ <section class="verify-card" id="verifyCard">
+  <div id="verifyContent"></div>
+ </section>
+</main>
+<footer><div class="footer-top"><div class="container footer-grid">
+ <div class="footer-logo"><img src="images/logo ps.png" alt="Prasetya Studio"><p>Prasetya Studio membantu kebutuhan desain grafis, identitas visual, dan website agar tampil lebih profesional.</p></div>
+ <div><h4>Layanan</h4><a>Desain Grafis</a><a>Desain Website</a><a>UI/UX Design</a><a>Digital Creative</a></div>
+ <div><h4>Kontak</h4><a href="https://wa.me/6285143080554">WhatsApp: +62 851-4308-0554</a><a href="mailto:prasetyastudioservicehub@gmail.com">prasetyastudioservicehub@gmail.com</a><a>Banjarnegara, Jawa Tengah</a></div>
+</div></div><div class="footer-bottom">© 2026 Prasetya Studio. All rights reserved. • #UrusanDesainJadiLebihMudah</div></footer>
+<script>
+const API_URL = "https://script.google.com/macros/s/AKfycbwMCfqbUGu8Ml5f5TP77RODtM8Z1Z6q7llEciYsAaeCoz40a7yGGyENuTwjWb4Bep4I/exec";
+const $ = id => document.getElementById(id);
+function toggleMenu(){const n=$("mobileNav");n.style.display=n.style.display==="block"?"none":"block";}
+function showMessage(text,type){const m=$("formMessage");m.textContent=text;m.className="message "+type;}
+document.querySelectorAll('input[type="color"][data-color]').forEach(picker=>{
+ const field=document.querySelector(`[name="${picker.dataset.color}"]`);
+ picker.addEventListener("input",()=>field.value=picker.value.toUpperCase());
+ field.addEventListener("input",()=>{if(/^#[0-9a-f]{6}$/i.test(field.value))picker.value=field.value;});
+});
+function rupiah(value){const n=String(value||"").replace(/[^\d]/g,"");return n?new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(Number(n)):"-";}
+function esc(value){return String(value??"-").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function loadContract(id){
+ $("formShell").style.display="none";$("progress").style.display="none";$("introText").textContent="Halaman verifikasi kontrak digital Prasetya Studio.";
+ const card=$("verifyCard");card.style.display="block";$("verifyContent").innerHTML='<p style="text-align:center">Memuat data kontrak...</p>';
+ try{
+  const res=await fetch(`${API_URL}?action=get_contract&contract=${encodeURIComponent(id)}`);
+  const data=await res.json();if(!data.ok)throw new Error(data.error||"Kontrak tidak ditemukan.");
+  const c=data.contract;
+  const fields=[
+   ["Nama klien",c.client_name],["Perusahaan/instansi",c.client_company],["Kontak",c.client_phone],["Email",c.client_email],
+   ["Jenis project",c.project_type],["Nama project",c.project_name],["Deskripsi",c.project_description],["Deliverables",c.deliverables],
+   ["Konsep",c.concept],["Gaya visual",c.style_direction],["Warna utama",c.color_primary],["Warna sekunder",c.color_secondary],
+   ["Warna aksen",c.color_accent],["Preferensi font",c.font_preferences],["Ukuran/dimensi",c.dimensions],["Platform",c.platform],
+   ["Fitur/halaman",c.features],["Jumlah halaman/variasi",c.pages_count],["Domain & hosting",c.domain_hosting],
+   ["Target penyelesaian",c.deadline],["Jumlah revisi",c.revision_count],["Biaya project",rupiah(c.project_price)],
+   ["Ketentuan pembayaran",c.payment_terms],["Hak penggunaan",c.usage_rights],["Kerahasiaan",c.confidentiality],
+   ["Persetujuan klien",c.client_signature],["Perwakilan studio",c.studio_signature],["Dibuat pada",c.created_at]
+  ];
+  $("verifyContent").innerHTML=`<div class="verify-head"><div><h2 style="margin:0 0 4px">Kontrak Project Prasetya Studio</h2><div class="result-code">${esc(c.contract_id)}</div><p style="margin:6px 0;color:#64748b;font-size:12px">Dokumen digital terdaftar pada database Prasetya Studio.</p></div><span class="status">${esc(c.status)}</span></div><div class="verify-grid">${fields.map(([k,v])=>`<div class="verify-item"><span>${esc(k)}</span><strong>${esc(v||"-").replace(/\n/g,"<br>")}</strong></div>`).join("")}</div><div class="result-actions"><a class="btn btn-primary" href="${esc(c.pdf_url||"#")}" target="_blank" rel="noopener" ${c.pdf_url?"":"style='pointer-events:none;opacity:.5'"}><i class='bx bx-download'></i> Download PDF</a><button class="btn btn-light" onclick="window.print()"><i class='bx bx-printer'></i> Cetak halaman</button></div>`;
+ }catch(err){$("verifyContent").innerHTML=`<div class="verify-error"><i class='bx bx-error-circle' style="font-size:35px"></i><h3>Kontrak tidak dapat ditemukan</h3><p>${esc(err.message)}</p></div>`;}
+}
+$("contractForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ if(!e.currentTarget.reportValidity())return;
+ const btn=$("submitBtn");btn.disabled=true;btn.innerHTML="<i class='bx bx-loader-alt bx-spin'></i> Menyimpan kontrak...";
+ try{
+  const form=new FormData(e.currentTarget),payload={action:"create_contract"};
+  for(const [k,v] of form.entries())if(k!=="agreement")payload[k]=String(v).trim();
+  payload.project_price=String(payload.project_price||"").replace(/[^\d]/g,"");
+  const response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+  const data=await response.json();if(!data.ok)throw new Error(data.error||"Gagal menyimpan kontrak.");
+  $("resultCode").textContent=data.contract_id;
+  $("pdfLink").href=data.pdf_url;
+  $("verifyLink").href=data.verification_url;
+  $("result").style.display="block";$("result").scrollIntoView({behavior:"smooth",block:"center"});
+  showMessage("Kontrak berhasil disimpan dan PDF siap diunduh.","success");
+ }catch(err){showMessage(err.message||"Terjadi kesalahan saat menyimpan data.","error");}
+ finally{btn.disabled=false;btn.innerHTML="<i class='bx bx-save'></i> Simpan & Buat Kontrak PDF";}
+});
+const params=new URLSearchParams(location.search),contractId=params.get("contract");
+if(contractId)loadContract(contractId);
+</script>
+</body></html>
